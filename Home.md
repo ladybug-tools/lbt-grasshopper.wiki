@@ -14,13 +14,13 @@ under the hood of your software, you have come to the right place!
 
 ## General Pages
 
-**[1-Windows Installation Steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1-Windows-Installation-Steps)**
+**[1.1 Windows Installation Steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.1-Windows-Installation-Steps)**
 
-**[2-Mac Installation Steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/2-Mac-Installation-Steps)**
+**[1.2 Mac Installation Steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.2-Mac-Installation-Steps)**
 
-**[3-Verifying Your Installation](https://github.com/ladybug-tools/lbt-grasshopper/wiki/3-Verifying-Your-Installation)**
+**[1.3 Verifying Your Installation](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.3-Verifying-Your-Installation)**
 
-**[4-Compatibility Matrix](https://github.com/ladybug-tools/lbt-grasshopper/wiki/4-Compatibility-Matrix)**
+**[1.4 Compatibility Matrix](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.4-Compatibility-Matrix)**
 
 ## Pages For Specific Grasshopper Plugin Versions
 
