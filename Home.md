@@ -10,8 +10,9 @@ be selling a single-click executable installer, which is recommended when instal
 Ladybug Tools on multiple computers, such as those managed by an IT department.
 For more info on the single-click installer, please email info@ladybug.tools.
 
-However, if you are on your own machine and you enjoy learning about what is
-under the hood of your software, you have come to the right place!
+If you are on your own machine and you enjoy learning about what is under the
+hood of your software, you have come to the right place and you should follow
+the instructions below for your operating system!
 
 ## Table of Contents
 
