@@ -12,7 +12,7 @@ on computers managed by an IT department.
 However, if you are on your own machine and you enjoy learning about what is
 under the hood of your software, you have come to the right place!
 
-## General Pages
+## Table of Contents
 
 **[1.1 Windows Installation Steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.1-Windows-Installation-Steps)**
 
@@ -21,7 +21,3 @@ under the hood of your software, you have come to the right place!
 **[1.3 Verifying Your Installation](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.3-Verifying-Your-Installation)**
 
 **[1.4 Compatibility Matrix](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.4-Compatibility-Matrix)**
-
-## Pages For Specific Grasshopper Plugin Versions
-
-These will be coming soon.
