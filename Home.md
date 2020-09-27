@@ -5,14 +5,14 @@ Following them will allow you to get a fully-working version of the Ladybug Tool
 Plugin for free, which is possible because all of Ladybug Tools and the engines
 it uses are [open source](https://en.wikipedia.org/wiki/Open_source).
 
-If you are looking for a faster installation with fewer steps, Ladybug Tools will also
+If you are looking for a faster installation with fewer steps, Ladybug Tools will
 be selling a single-click executable installer, which is recommended when installing 
 Ladybug Tools on multiple computers, such as those managed by an IT department.
 For more info on the single-click installer, please email info@ladybug.tools.
 
 If you are on your own machine and you enjoy learning about what is under the
 hood of your software, you have come to the right place and you should follow
-the instructions below for your operating system!
+the instructions below.
 
 ## Table of Contents
 
