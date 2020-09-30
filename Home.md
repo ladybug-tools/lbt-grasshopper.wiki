@@ -6,7 +6,7 @@ Plugin for free, which is possible because all of Ladybug Tools and the engines
 it uses are [open source](https://en.wikipedia.org/wiki/Open_source).
 
 If you are looking for a faster installation with fewer steps, Ladybug Tools is
-selling a single-click executable installer, which is highly recommended when installing 
+selling single-click executable installers, which are highly recommended when installing 
 Ladybug Tools on multiple computers, such as those managed by an IT department.
 If you are interested in purchasing the single-click installer, please email info@ladybug.tools.
 
