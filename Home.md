@@ -5,14 +5,19 @@ Following them will allow you to get a fully-working version of the Ladybug Tool
 Plugin for free, which is possible because all of Ladybug Tools and the engines
 it uses are [open source](https://en.wikipedia.org/wiki/Open_source).
 
-If you are looking for a faster installation with fewer steps, Ladybug Tools is
-selling single-click executable installers, which are highly recommended when installing 
-Ladybug Tools on multiple computers, such as those managed by an IT department.
-If you are interested in purchasing the single-click installer, please email info@ladybug.tools.
+**If you are installing on Windows**, you can install by downloading and running
+the [**FREE SINGLE-CLICK POLLINATION INSTALLER**](https://www.pollination.cloud/grasshopper-plugin).
+All that you have to do is create an account on our Pollination platform and you
+can download the free Pollination Grasshopper installer, which comes with a copy
+of the latest version of Ladybug Tools. The single-click installer also includes
+a compatible copy of Radiance and OpenStudio, which are installed in a manner
+so that they won’t interfere with other versions of these engines that you may
+have on your system. This is MUCH easier than following the instructions in
+the links below.
 
-If you are on your own machine and you enjoy learning about what is under the
-hood of your software, you have come to the right place and you should follow
-the instructions below.
+If you are on a Mac or you just enjoy learning about the different software
+packages under the hood of your software, you can follow the instructions
+in the links below.
 
 ## Table of Contents
 
